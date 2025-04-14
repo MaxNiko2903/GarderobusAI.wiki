@@ -1,13 +1,18 @@
 # 📚 Table of Contents
 
-1. [Introduction](/Problem)
-2. [Project Overview](https://github.com/MaxNiko2903/GarderobusAI/wiki/Problem)
-3. [Key Features](/Key-Features)
-4. [How It Works](/How-It-Works)
-5. [Technical Stack](/Technical-Stack)
-6. [Design Prototypes](/Design-Prototypes)
-7. [Current Status](/Current-Status)
-8. [Support Us](/Support-Us)
-9. [Contributors](/Contributors)
-
+1. [Home](https://github.com/MaxNiko2903/GarderobusAI/wiki)
+2. [Problem](https://github.com/MaxNiko2903/GarderobusAI/wiki/Problem)
+3. [Solution](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+4. [Market Analysis ](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+5. [Business Model](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+6. [Technology](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+7. [Marketing Strategy](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+8. [Competitors](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+9. [Financial Projections](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+10. [Team](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+11. [Roadmap](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+12. [Request for Funding](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+13. [Installation Guide](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+14. [Usage Guide](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
+15. [FAQ](https://github.com/MaxNiko2903/GarderobusAI/wiki/)
 ---
