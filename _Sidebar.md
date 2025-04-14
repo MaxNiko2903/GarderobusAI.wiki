@@ -1,6 +1,6 @@
 # 📚 Table of Contents
 
-1. [Introduction](/Introduction)
+1. [Introduction](/Problem)
 2. [Project Overview](/Project-Overview)
 3. [Key Features](/Key-Features)
 4. [How It Works](/How-It-Works)
